@@ -5,12 +5,12 @@
  * Description:       Fireworks AI provider for the WordPress AI Client.
  * Requires at least: 7.0
  * Requires PHP:      7.4
- * Version:           1.0.2
+ * Version:           1.0.3
  * Author:            Bestony
  * Author URI:        https://github.com/bestony
  * License:           GPL-2.0-or-later
  * License URI:       https://spdx.org/licenses/GPL-2.0-or-later.html
- * Text Domain:       bestony-ai-provider-for-fireworks-ai
+ * Text Domain:       ai-provider-for-fireworks-ai
  *
  * @package FireworksAi\AiProvider
  */

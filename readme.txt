@@ -3,7 +3,7 @@ Contributors:      bestony
 Tags:              ai, connector, fireworks, artificial-intelligence
 Requires at least: 7.0
 Tested up to:      7.1
-Stable tag:        1.0.2
+Stable tag:        1.0.3
 Requires PHP:      7.4
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -68,6 +68,10 @@ Client performs a request, and it does not log prompts, tokens, cookies, or Auth
 * Privacy Policy: https://fireworks.ai/privacy-policy
 
 == Changelog ==
+
+= 1.0.3 =
+* Fix the text domain to match the ai-provider-for-fireworks-ai plugin slug
+  per the WordPress.org plugin review.
 
 = 1.0.2 =
 * Rename the plugin to Bestony AI Provider for Fireworks AI and the slug to
