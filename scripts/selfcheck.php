@@ -121,12 +121,12 @@ check(
     'timeouts are long enough for an LLM request'
 );
 $headerVersion = '';
-if (preg_match('/^ \* Version:\s*(\S+)/m', (string) file_get_contents($root . '/ai-provider-for-fireworks-ai.php'), $matches)) {
+if (preg_match('/^ \* Version:\s*(\S+)/m', (string) file_get_contents($root . '/bestony-ai-provider-for-fireworks-ai.php'), $matches)) {
     $headerVersion = $matches[1];
 }
 check($headerVersion !== '', 'plugin header declares a version');
 check(
-    FireworksConfig::getUserAgent() === 'ai-provider-for-fireworks-ai/' . $headerVersion,
+    FireworksConfig::getUserAgent() === 'bestony-ai-provider-for-fireworks-ai/' . $headerVersion,
     'User-Agent identifies the plugin version'
 );
 check(!FireworksConfig::hasCredentials(), 'without the AI Client no credential is reported');
@@ -308,7 +308,7 @@ function use_sdk_checks(): void
         'generation request carries Bearer authentication'
     );
     check(
-        isset($headers['User-Agent'][0]) && strpos($headers['User-Agent'][0], 'ai-provider-for-fireworks-ai/') === 0,
+        isset($headers['User-Agent'][0]) && strpos($headers['User-Agent'][0], 'bestony-ai-provider-for-fireworks-ai/') === 0,
         'generation request carries the plugin User-Agent'
     );
     check(

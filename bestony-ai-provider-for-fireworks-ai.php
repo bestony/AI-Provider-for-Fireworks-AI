@@ -1,16 +1,16 @@
 <?php
 /**
- * Plugin Name:       AI Provider for Fireworks AI
+ * Plugin Name:       Bestony AI Provider for Fireworks AI
  * Plugin URI:        https://github.com/bestony/AI-Provider-for-Fireworks-AI
  * Description:       Fireworks AI provider for the WordPress AI Client.
  * Requires at least: 7.0
  * Requires PHP:      7.4
- * Version:           1.0.1
+ * Version:           1.0.2
  * Author:            Bestony
  * Author URI:        https://github.com/bestony
  * License:           GPL-2.0-or-later
  * License URI:       https://spdx.org/licenses/GPL-2.0-or-later.html
- * Text Domain:       ai-provider-for-fireworks-ai
+ * Text Domain:       bestony-ai-provider-for-fireworks-ai
  *
  * @package FireworksAi\AiProvider
  */

@@ -1,4 +1,4 @@
-# AI Provider for Fireworks AI
+# Bestony AI Provider for Fireworks AI
 
 This plugin registers Fireworks AI as a provider for the WordPress AI Client. It uses Fireworks'
 OpenAI-compatible Chat Completions API for text generation, vision input, tool calls, structured JSON

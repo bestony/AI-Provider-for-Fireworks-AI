@@ -1,9 +1,9 @@
-=== AI Provider for Fireworks AI ===
+=== Bestony AI Provider for Fireworks AI ===
 Contributors:      bestony
 Tags:              ai, connector, fireworks, artificial-intelligence
 Requires at least: 7.0
 Tested up to:      7.1
-Stable tag:        1.0.1
+Stable tag:        1.0.2
 Requires PHP:      7.4
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -27,7 +27,7 @@ accounts/fireworks/models/glm-5p3-flash
 
 == Installation ==
 
-1. Upload the plugin directory to /wp-content/plugins/ai-provider-for-fireworks-ai/.
+1. Upload the plugin directory to /wp-content/plugins/bestony-ai-provider-for-fireworks-ai/.
 2. Activate the plugin through the Plugins menu.
 3. Open Settings → Connectors and save a Fireworks API key.
 
@@ -68,6 +68,10 @@ Client performs a request, and it does not log prompts, tokens, cookies, or Auth
 * Privacy Policy: https://fireworks.ai/privacy-policy
 
 == Changelog ==
+
+= 1.0.2 =
+* Rename the plugin to Bestony AI Provider for Fireworks AI and the slug to
+  bestony-ai-provider-for-fireworks-ai per the WordPress.org plugin review.
 
 = 1.0.1 =
 * Add ABSPATH guards to plugin and self-check files for direct-access protection.

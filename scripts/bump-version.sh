@@ -11,7 +11,7 @@ case "$part" in
   *) echo "usage: $0 major|minor|patch" >&2; exit 2 ;;
 esac
 
-plugin_file="ai-provider-for-fireworks-ai.php"
+plugin_file="bestony-ai-provider-for-fireworks-ai.php"
 readme_file="readme.txt"
 config_file="src/Util/FireworksConfig.php"
 version=$(grep -m1 '^ \* Version:' "$plugin_file" | awk '{print $3}')

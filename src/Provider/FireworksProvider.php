@@ -69,7 +69,7 @@ final class FireworksProvider extends AbstractApiProvider
         if (version_compare(AiClient::VERSION, '1.2.0', '>=')) {
             $description = 'OpenAI-compatible text and vision generation with Fireworks AI serverless models.';
             $args[] = function_exists('__')
-                ? __('OpenAI-compatible text and vision generation with Fireworks AI serverless models.', 'ai-provider-for-fireworks-ai')
+                ? __('OpenAI-compatible text and vision generation with Fireworks AI serverless models.', 'bestony-ai-provider-for-fireworks-ai')
                 : $description;
         }
 
